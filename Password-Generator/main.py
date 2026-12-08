@@ -11,8 +11,12 @@ def password_generator(length):
 
 
 
-length = int(input("Enter the length of Password : "))
-if length <= 0 :
-    print("Enter a valid integer.")
-else :
-    print(password_generator(length))
+try:
+    length = int(input("Enter the length of Password : "))
+    if length <= 0 :
+        print("Enter a valid integer.")
+    else :
+        print(password_generator(length))
+
+except ValueError:
+    print("Please enter an integer value.")
