@@ -1,3 +1,5 @@
+import math as m
+
 def add(a,b):
     return (a+b)
 
@@ -19,4 +21,5 @@ def exponential(a,b):
 def modulus(a,b):
     return (a%b)
 
-
+def square(a):
+    return (a**2)
