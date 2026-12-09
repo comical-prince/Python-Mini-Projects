@@ -1,16 +1,20 @@
 # QR Code Generator
 
-A Python project that generates QR codes from user-provided text or URLs and saves them as PNG image files.
+A Python project that generates QR codes from user-provided text or URLs with customizable size and colors.
 
 ## Features
+
 - Generate QR codes from text or URLs.
-- Customize QR code size.
+- Customize QR code size (1–20).
 - Choose QR code and background colors.
 - Save QR codes as PNG images.
-- Display the generated QR code.
-- Handle empty inputs and invalid values.
+- Display generated QR codes.
+- Validate empty text and filenames.
+- Handle invalid size inputs.
+- Handle file-saving errors.
 
 ## Requirements
+
 - Python
 - qrcode
 - Pillow
@@ -28,6 +32,7 @@ python main.py
 ```
 
 ## How It Works
+
 1. Enter the text or URL.
 2. Choose the QR code size.
 3. Enter QR code and background colors.
@@ -36,9 +41,11 @@ python main.py
 6. The generated QR code is displayed.
 
 ## Technologies Used
+
 - Python
 - qrcode
 - Pillow
 
 ## Author
+
 Prince Gupta
