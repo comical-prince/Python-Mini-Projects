@@ -8,7 +8,7 @@ A collection of beginner-friendly Python projects built to improve programming s
 | --- | --- | --- | --- |
 | 01 | Password Generator | Generates secure random passwords. | Completed |
 | 02 | Smart Calculator | Performs basic arithmetic operations. | Completed |
-| 03 | QR Code Generator | Generates customizable QR codes from text and URLs. | V2 In Progress |
+| 03 | QR Code Generator | Generates customizable QR codes from text and URLs. | Completed |
 
 ## Tech Stack
 
