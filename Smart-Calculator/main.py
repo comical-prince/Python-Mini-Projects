@@ -38,47 +38,71 @@ def square_root(a):
     return m.sqrt(a)
 
 
+history = []
+result = 0
 while True:
     print(
-        "1.Addition\n2.Subtraction\n3.Multiplication.\n4.Division\n5.Exponential\n6.modulo\n7.Square\n8.Squareroot\n9.Exit"
+        "1.Addition\n2.Subtraction\n3.Multiplication.\n4.Division\n5.Exponential\n6.modulo\n7.Square\n8.Squareroot\n9.History\n10.Exit"
     )
+    print("--" * 30)
 
     try:
         choice = int(input("Enter operation no: "))
-        if choice in range(1, 7):
+
+        if choice == 10:
+            break
+
+        elif choice == 9:
+            print(f"History : {history}")
+            continue
+
+        elif choice in range(1, 7):
             a = float(input("Enter first number : "))
             b = float(input("Enter second number : "))
+
         elif choice in range(7, 9):
             a = float(input("Enter the number : "))
-        elif choice == 9:
-            break
+
+        else:
+            print("Enter a valid Operation..")
+            continue
+
         match choice:
             case 1:
-                print(f"Result : {add(a,b)}")
+                result = add(a, b)
+
             case 2:
-                print(f"Result : {subtract(a,b)}")
+                result = subtract(a, b)
 
             case 3:
-                print(f"Result : {multiply(a,b)}")
+                result = multiply(a, b)
 
             case 4:
-                print(f"Result : {divide(a,b)}")
+                result = divide(a, b)
 
             case 5:
-                print(f"Result : {exponential(a,b)}")
+                result = exponential(a, b)
 
             case 6:
-                print(f"Result : {modulus(a,b)}")
+                result = modulus(a, b)
 
             case 7:
-                print(f"Result : {square(a)}")
+                result = square(a)
 
             case 8:
-                print(f"Result : {square_root(a)}")
+                result = square_root(a)
 
-            case _:
-                print("Enter a valid Operation..")
+        print(f"Result : {result}")
+
+        if not isinstance(result, str):
+            if len(history) < 10:
+                history.append(result)
+            else:
+                history.pop(0)
+                history.append(result)
 
     except ValueError:
-        print("Please enter a numeric value")
+         print("Please enter a numeric value")
 
+
+    print("==" * 30)
