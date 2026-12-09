@@ -23,3 +23,6 @@ def modulus(a,b):
 
 def square(a):
     return (a**2)
+
+def square_root(a):
+    return m.sqrt(a)
