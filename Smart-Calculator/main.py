@@ -9,12 +9,14 @@ def multiply(a,b):
 
 def divide(a,b):
     try:
-        return a/b
+        return (a/b)
     except ZeroDivisionError:
         return "Cannot divide by zero"
 
 def exponential(a,b):
     return (a**b)
 
+def modulus(a,b):
+    return (a%b)
 
 
