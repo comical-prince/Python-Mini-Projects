@@ -13,5 +13,8 @@ def divide(a,b):
     except ZeroDivisionError:
         return "Enter a valid Divisor"
 
+def exponential(a,b):
+    return (a**b)
+
 
 
