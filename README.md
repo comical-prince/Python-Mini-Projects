@@ -1,40 +1,46 @@
 # Python Mini Projects
 
-A collection of beginner-friendly Python projects built using Python. This repository contains small projects developed to improve programming skills, understand Python concepts, and gain practical experience.
+A collection of beginner-friendly Python projects built to improve programming skills through practical implementation.
 
 ## Projects
 
 | No. | Project | Description | Status |
-|---|---|---|---|
-| 1 | Password Generator | Generates secure random passwords using Python's secrets module. | In Progress |
-| 2 | Smart Calculator | Performs mathematical operations and maintains calculation history. | Planned |
-| 3 | Currency Converter | Converts currencies using exchange rates. | Planned |
-| 4 | QR Code Generator | Generates QR codes from text and URLs. | Planned |
+| --- | --- | --- | --- |
+| 01 | Password Generator | Generates secure random passwords. | Completed |
+| 02 | Smart Calculator | Performs basic arithmetic operations. | Completed |
+| 03 | QR Code Generator | Generates customizable QR codes from text and URLs. | V2 In Progress |
 
-## Technologies Used
+## Tech Stack
 
 - Python
-- Python Standard Library
-- External Python Libraries (where required)
+- Python Libraries
 
-## Project Structure
+## Repository Structure
 
 ```text
 Python-Mini-Projects/
 │
 ├── Password-Generator/
+│   ├── main.py
+│   └── README.md
+│
 ├── Smart-Calculator/
+│   ├── main.py
+│   └── README.md
+│
 ├── QR-Code-Generator/
+│   ├── main.py
+│   └── README.md
 │
 └── README.md
 ```
 
 ## Purpose
 
-- Practice Python programming.
-- Improve logical thinking and problem-solving.
-- Explore Python libraries and modules.
-- Build practical mini-projects.
+- Improve Python programming skills.
+- Practice problem-solving.
+- Learn Python libraries.
+- Build practical projects.
 
 ## Author
 
@@ -42,4 +48,4 @@ Prince Gupta
 
 ---
 
-More projects and improvements will be added as development progresses.
+More Python projects will be added to this repository as I continue learning and building.
