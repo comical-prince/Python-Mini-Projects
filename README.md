@@ -24,7 +24,6 @@ Python-Mini-Projects/
 │
 ├── Password-Generator/
 ├── Smart-Calculator/
-├── Currency-Converter/
 ├── QR-Code-Generator/
 │
 └── README.md
