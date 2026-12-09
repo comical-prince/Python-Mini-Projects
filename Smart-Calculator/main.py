@@ -25,4 +25,6 @@ def square(a):
     return (a**2)
 
 def square_root(a):
+    if a < 0:
+        raise ValueError("Square root of negative number is not allowed")
     return m.sqrt(a)
